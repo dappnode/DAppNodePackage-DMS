@@ -80,7 +80,7 @@
     {
       "arg": "UPSTREAM_VERSION_PROMETHEUS",
       "repo": "prometheus/prometheus",
-      "version": "v3.14.0"
+      "version": "v3.17.0"
     },
     {
       "arg": "UPSTREAM_VERSION_GRAFANA",
