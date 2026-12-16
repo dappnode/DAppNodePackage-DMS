@@ -18,10 +18,10 @@
     "@types/node": "^26.1.0",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
-    "eslint": "^10.6.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-import": "^2.32.0",
-    "@typescript-eslint/eslint-plugin": "^8.63.0",
-    "@typescript-eslint/parser": "8.63.0"
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "8.76.0"
   },
   "dependencies": {
     "@types/node": "^26.1.0",
