@@ -70,27 +70,27 @@
     {
       "arg": "UPSTREAM_VERSION_NODE_EXPORTER",
       "repo": "prometheus/node_exporter",
-      "version": "v1.12.1"
+      "version": "v1.13.1"
     },
     {
       "arg": "UPSTREAM_VERSION_CADVISOR",
       "repo": "google/cadvisor",
-      "version": "v0.60.5"
+      "version": "v0.61.1"
     },
     {
       "arg": "UPSTREAM_VERSION_PROMETHEUS",
       "repo": "prometheus/prometheus",
-      "version": "v3.14.0"
+      "version": "v3.17.0"
     },
     {
       "arg": "UPSTREAM_VERSION_GRAFANA",
       "repo": "grafana/grafana",
-      "version": "13.2.1"
+      "version": "13.4.0"
     },
     {
       "arg": "UPSTREAM_VERSION_LOKI",
       "repo": "grafana/loki",
-      "version": "3.7.7"
+      "version": "3.7.11"
     }
   ],
   "version": "2.0.4"
