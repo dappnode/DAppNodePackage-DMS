@@ -85,7 +85,7 @@
     {
       "arg": "UPSTREAM_VERSION_GRAFANA",
       "repo": "grafana/grafana",
-      "version": "13.4.0"
+      "version": "13.4.1"
     },
     {
       "arg": "UPSTREAM_VERSION_LOKI",
@@ -93,5 +93,5 @@
       "version": "3.7.11"
     }
   ],
-  "version": "2.0.4"
+  "version": "2.0.5"
 }
