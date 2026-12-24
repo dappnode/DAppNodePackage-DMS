@@ -75,7 +75,7 @@
     {
       "arg": "UPSTREAM_VERSION_CADVISOR",
       "repo": "google/cadvisor",
-      "version": "v0.61.1"
+      "version": "v0.62.0"
     },
     {
       "arg": "UPSTREAM_VERSION_PROMETHEUS",
@@ -93,5 +93,5 @@
       "version": "3.7.11"
     }
   ],
-  "version": "2.0.4"
+  "version": "2.0.5"
 }
